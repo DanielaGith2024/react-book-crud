@@ -1,0 +1,63 @@
+# 📚 Gestor de Inventario de Libros (Full-Stack CRUD)
+
+Este proyecto es una solución completa a un ejercicio de prueba técnica que implementa las operaciones básicas **CRUD (Crear, Leer, Actualizar, Eliminar)** para gestionar una colección de libros.
+
+La aplicación está diseñada bajo una arquitectura **desacoplada**: una API de alto rendimiento en el Backend y una interfaz de usuario dinámica en el Frontend.
+
+---
+
+## 🌟 Arquitectura y Tecnologías Clave
+
+| Componente | Tecnología | Rol Principal |
+| :--- | :--- | :--- |
+| **Backend (API)** | **Python 3.x, FastAPI** | Crea la API RESTful. El código principal es **`principal.py`**. |
+| **Servidor API** | **Uvicorn** | Servidor ASGI ultrarrápido que ejecuta la aplicación FastAPI. |
+| **Frontend (UI)** | **React** | Biblioteca principal para construir la interfaz de usuario en la carpeta **`interfaz de libro`** (o `book-frontend`). |
+| **Conexión Segura** | **CORS Middleware** | Configurado en FastAPI para permitir la comunicación entre el puerto 3000 (Frontend) y el puerto 8000 (Backend). |
+| **Datos** | Lista en memoria | Almacenamiento temporal de los datos de los libros. |
+
+---
+
+## 🛠️ Endpoints de la API (Backend)
+
+La API opera en el puerto `http://127.0.0.1:8000` y gestiona el recurso `/books`.
+
+| Método | Ruta | Descripción |
+| :--- | :--- | :--- |
+| `POST` | `/books` | **C**rear un nuevo libro. |
+| `GET` | `/books` | **R**eer y listar todos los libros. |
+| `GET` | `/books/{id}` | **R**eer los detalles de un libro específico. |
+| `PUT` | `/books/{id}` | **U**pdate (Actualizar) la información de un libro existente. |
+| `DELETE` | `/books/{id}` | **D**elete (Eliminar) un libro de la colección. |
+
+---
+
+## ⚙️ Instrucciones de Instalación y Ejecución Local
+
+Para ejecutar esta aplicación, necesitarás dos terminales separadas, ya que el Backend y el Frontend deben correr al mismo tiempo.
+
+### Prerrequisitos
+
+* **Python 3.x**
+* **Node.js y npm**
+
+### 1. Iniciar el Backend (FastAPI)
+
+Utiliza la primera terminal para iniciar la API.
+
+**a. Navegar:** Ve a la carpeta raíz del proyecto (`BOOK_API`).
+
+```bash
+cd /ruta/a/BOOK_API
+
+**b. Instalar dependencias de Python:**
+
+Intento
+
+pip install fastapi uvicorn pydantic python-multipart
+
+**Ejecutar el Servidor:** Deja esta terminal corriendo; la API estará disponible en http://127.0.0.1:8000.
+
+Intento
+
+uvicorn principal:app --reload

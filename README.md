@@ -112,7 +112,7 @@ Las contribuciones son bienvenidas. Por favor, lee las directrices de contribuci
 
 ## 📧 Contacto
 
-Tu nombre - [@tu_twitter](https://twitter.com/tu_twitter) - tu@email.com
+Daniela Lopez C - chicalopezdaniela070221@gmial.com
 
 ---
 
